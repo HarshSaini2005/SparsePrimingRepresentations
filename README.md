@@ -67,3 +67,4 @@ If you'd like a bit more on information theory, check out this video and Medium 
 
 - Beyond Vector Search: Knowledge Management with Generative AI: https://youtu.be/YjdmYCd6y0M
 - Medium: https://medium.com/@dave-shap/beyond-vector-search-knowledge-management-with-generative-ai-6c2d10b481a0
+# this document help to understand the concept and project 
